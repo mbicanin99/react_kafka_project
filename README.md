@@ -1,3 +1,24 @@
+# Real-Time Data Streaming App (React + Kafka)
+
+A full-stack project that streams live data through **Apache Kafka** and shows it in a **React** frontend.
+
+## How it works
+
+1. `producer.py` (Python) sends data to a Kafka topic
+2. `consumer.py` / `consumer-producer.py` (Python) read and process messages from Kafka
+3. `server.js` (Node.js) passes the data on to the frontend
+4. The React app in `front/` displays the data as it arrives
+
+## Tech stack
+
+React · Node.js · Apache Kafka · Python
+
+## Setup
+
+Step-by-step setup instructions (in Serbian) are below.
+
+---
+
 # Uputstva za Instalaciju i Pokretanje Projekta
 
 ## Instalacija Virtuelne Mašine i Ubuntu-a
